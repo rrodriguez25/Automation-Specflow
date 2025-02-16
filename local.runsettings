@@ -1,0 +1,14 @@
+<RunSettings>
+  <TestRunParameters>
+    <Parameter name="HttpTestDomain" value="restcountries" />
+    <Parameter name="UITestDomain" value="saucedemo" />
+    
+    <Parameter name="DBserver" value="PL_v55_qa_Blank" />
+    <Parameter name="DBloginCredentials" value="user\password" />
+    <Parameter name="DBport" value="" />
+
+    <Parameter name="ImplicitWait" value="20" />
+    <Parameter name="HeadlessMode" value="false" />
+    
+  </TestRunParameters>
+</RunSettings>

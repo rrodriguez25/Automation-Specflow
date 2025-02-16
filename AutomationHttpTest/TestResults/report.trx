@@ -1,0 +1,197 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="8b93ccfb-e6f6-4364-a08b-32b95ec38af8" name="Raciel.Rodriguez@MRIPF3GRQ4B 2024-09-20 13:28:42" runUser="MRISOFTWARE\Raciel.Rodriguez" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2024-09-20T13:28:42.5727794-04:00" queuing="2024-09-20T13:28:42.5727798-04:00" start="2024-09-20T13:28:40.2137500-04:00" finish="2024-09-20T13:28:47.4715640-04:00" />
+  <TestSettings name="default" id="8d346a5d-f400-4853-b151-db80850e256a">
+    <Deployment runDeploymentRoot="Raciel.Rodriguez_MRIPF3GRQ4B_2024-09-20_13_28_42" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="7a96ce98-ca33-435d-9c15-dfbd051adda4" testId="c81d2215-e150-5d52-2f80-1cc8c69928fc" testName="Test03_VSTouchRedirect" computerName="MRIPF3GRQ4B" duration="00:00:00.0489599" startTime="2024-09-20T13:28:42.4757415-04:00" endTime="2024-09-20T13:28:42.5247029-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7a96ce98-ca33-435d-9c15-dfbd051adda4">
+      <Output>
+        <StdOut>Given Run Test Scenarios individually&#xD;
+-&gt; done: GlobalSteps.GivenRunTestScenariosIndividually() (0.0s)&#xD;
+When Navigate to Web URL AA ESI legacy, path: "/vstouch"&#xD;
+Url is https://ng5.angusanywhere.com/vstouch&#xD;
+-&gt; done: WebURLRedirectionStep.WhenNavigateToWebURLAAESILegacyPath("/vstouch") (0.0s)&#xD;
+Then Web URL should redirect to new Domain, statusCode: 302&#xD;
+-&gt; done: WebURLRedirectionStep.ThenWebURLShouldRedirectToNewDomainPathAndStatusCode(302) (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="ee24d53b-81e1-4e5f-810c-8221c57ba804" testId="82cc943b-efa4-c7ee-75c3-9e5fbbd5eaee" testName="Test02_AdminWebRedirect" computerName="MRIPF3GRQ4B" duration="00:00:00.0766600" startTime="2024-09-20T13:28:42.3789439-04:00" endTime="2024-09-20T13:28:42.4556046-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ee24d53b-81e1-4e5f-810c-8221c57ba804">
+      <Output>
+        <StdOut>Given Run Test Scenarios individually&#xD;
+-&gt; done: GlobalSteps.GivenRunTestScenariosIndividually() (0.0s)&#xD;
+When Navigate to Web URL AA ESI legacy, path: "/adminweb"&#xD;
+Url is https://ng5.angusanywhere.com/adminweb&#xD;
+-&gt; done: WebURLRedirectionStep.WhenNavigateToWebURLAAESILegacyPath("/adminweb") (0.1s)&#xD;
+Then Web URL should redirect to new Domain, statusCode: 302&#xD;
+-&gt; done: WebURLRedirectionStep.ThenWebURLShouldRedirectToNewDomainPathAndStatusCode(302) (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="402a718f-10e1-42ef-9b5b-7cf5857183f3" testId="9bb8b6af-6990-cd8f-a704-ce473d9650ff" testName="Test05_TenantResponsiveRedirect" computerName="MRIPF3GRQ4B" duration="00:00:00.1149380" startTime="2024-09-20T13:28:42.6255872-04:00" endTime="2024-09-20T13:28:42.7405279-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="402a718f-10e1-42ef-9b5b-7cf5857183f3">
+      <Output>
+        <StdOut>Given Run Test Scenarios individually&#xD;
+-&gt; done: GlobalSteps.GivenRunTestScenariosIndividually() (0.0s)&#xD;
+When Navigate to Web URL AA ESI legacy, path: "/Tenant/qacompany/responsive/default.aspx"&#xD;
+Url is https://ng5.angusanywhere.com/Tenant/qacompany/responsive/default.aspx&#xD;
+-&gt; done: WebURLRedirectionStep.WhenNavigateToWebURLAAESILegacyPath("/Tenant/qacompany...") (0.1s)&#xD;
+Then Web URL should redirect to new Domain, statusCode: 302&#xD;
+-&gt; done: WebURLRedirectionStep.ThenWebURLShouldRedirectToNewDomainPathAndStatusCode(302) (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="3ad17dcd-7c7a-4399-8f7c-4d556c0e3321" testId="62f4a0b9-5de4-64a3-1997-c505294583d7" testName="TestsForHeartbeatVSContactless" computerName="MRIPF3GRQ4B" duration="00:00:01.9502840" startTime="2024-09-20T13:28:42.2017536-04:00" endTime="2024-09-20T13:28:44.1520379-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3ad17dcd-7c7a-4399-8f7c-4d556c0e3321">
+      <Output>
+        <StdOut>Given Authenticate to Visitor Contactless App&#xD;
+  --- table step argument ---&#xD;
+  | Username        | Password  |&#xD;
+  | contactlessuser | Angus1125 |&#xD;
+Url is https://ng5.angus.mrisoftware.com/authenticationapi/connect/token&#xD;
+Authentication for ContactlessVisitor: Token is 85ce7552a26d080c4e1d1452976ad3e7&#xD;
+-&gt; done: AuthenticationSteps.GivenAuthenticateToVisitorContactlessApp(&lt;table&gt;) (0.7s)&#xD;
+When Send heartbeat: deviceId = "AutomationTest_Sanity2022"&#xD;
+API: EmployeeAPIv2 - API endpoint: Post_VScontactless_Heartbeat_Send&#xD;
+Url is https://ng5.angus.mrisoftware.com/employeeapi/v2/visitor/set/heartbeat&#xD;
+-&gt; done: VSContactlessHeartbeatStep.WhenSendHeartbeatDeviceId("AutomationTest_Sa...") (0.7s)&#xD;
+Then Verify on DB: Heartbeat sent new ping&#xD;
+-&gt; done: VSContactlessHeartbeatStep.ThenVerifyOnDBHeartbeatSentNewPing() (0.5s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="7e3a7124-5ca2-4085-9ff1-18e18b088726" testId="fba6f587-8b43-afc2-c4f0-21dcd9844df4" testName="Test01_AAESIRedirect" computerName="MRIPF3GRQ4B" duration="00:00:00.1315840" startTime="2024-09-20T13:28:42.2387059-04:00" endTime="2024-09-20T13:28:42.3702314-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7e3a7124-5ca2-4085-9ff1-18e18b088726">
+      <Output>
+        <StdOut>Given Run Test Scenarios individually&#xD;
+-&gt; done: GlobalSteps.GivenRunTestScenariosIndividually() (0.0s)&#xD;
+When Navigate to Web URL AA ESI legacy, path: "/aa"&#xD;
+Url is https://ng5.angusanywhere.com/aa&#xD;
+-&gt; done: WebURLRedirectionStep.WhenNavigateToWebURLAAESILegacyPath("/aa") (0.1s)&#xD;
+Then Web URL should redirect to new Domain, statusCode: 302&#xD;
+-&gt; done: WebURLRedirectionStep.ThenWebURLShouldRedirectToNewDomainPathAndStatusCode(302) (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="af353320-d556-49f9-8b0e-de446cc5fcdf" testId="ce23a38d-9f1b-a1e7-b218-3dee1bed48fd" testName="Test04_RRPanelRedirect" computerName="MRIPF3GRQ4B" duration="00:00:00.0436930" startTime="2024-09-20T13:28:42.5431701-04:00" endTime="2024-09-20T13:28:42.5868670-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="af353320-d556-49f9-8b0e-de446cc5fcdf">
+      <Output>
+        <StdOut>Given Run Test Scenarios individually&#xD;
+-&gt; done: GlobalSteps.GivenRunTestScenariosIndividually() (0.0s)&#xD;
+When Navigate to Web URL AA ESI legacy, path: "/rrp"&#xD;
+Url is https://ng5.angusanywhere.com/rrp&#xD;
+-&gt; done: WebURLRedirectionStep.WhenNavigateToWebURLAAESILegacyPath("/rrp") (0.0s)&#xD;
+Then Web URL should redirect to new Domain, statusCode: 302&#xD;
+-&gt; done: WebURLRedirectionStep.ThenWebURLShouldRedirectToNewDomainPathAndStatusCode(302) (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Test02_AdminWebRedirect" storage="c:\github\qagen5\angushttptest\bin\debug\net6.0\angushttptest.dll" id="82cc943b-efa4-c7ee-75c3-9e5fbbd5eaee">
+      <Execution id="ee24d53b-81e1-4e5f-810c-8221c57ba804" />
+      <TestMethod codeBase="C:\GitHub\QAGen5\AngusHttpTest\bin\Debug\net6.0\AngusHttpTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="AngusHttpTest.Tests.Features.SanityTest.WebURLRedirectionFeature" name="Test02_AdminWebRedirect" />
+    </UnitTest>
+    <UnitTest name="Test03_VSTouchRedirect" storage="c:\github\qagen5\angushttptest\bin\debug\net6.0\angushttptest.dll" id="c81d2215-e150-5d52-2f80-1cc8c69928fc">
+      <Execution id="7a96ce98-ca33-435d-9c15-dfbd051adda4" />
+      <TestMethod codeBase="C:\GitHub\QAGen5\AngusHttpTest\bin\Debug\net6.0\AngusHttpTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="AngusHttpTest.Tests.Features.SanityTest.WebURLRedirectionFeature" name="Test03_VSTouchRedirect" />
+    </UnitTest>
+    <UnitTest name="Test01_AAESIRedirect" storage="c:\github\qagen5\angushttptest\bin\debug\net6.0\angushttptest.dll" id="fba6f587-8b43-afc2-c4f0-21dcd9844df4">
+      <Execution id="7e3a7124-5ca2-4085-9ff1-18e18b088726" />
+      <TestMethod codeBase="C:\GitHub\QAGen5\AngusHttpTest\bin\Debug\net6.0\AngusHttpTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="AngusHttpTest.Tests.Features.SanityTest.WebURLRedirectionFeature" name="Test01_AAESIRedirect" />
+    </UnitTest>
+    <UnitTest name="TestsForHeartbeatVSContactless" storage="c:\github\qagen5\angushttptest\bin\debug\net6.0\angushttptest.dll" id="62f4a0b9-5de4-64a3-1997-c505294583d7">
+      <Execution id="3ad17dcd-7c7a-4399-8f7c-4d556c0e3321" />
+      <TestMethod codeBase="C:\GitHub\QAGen5\AngusHttpTest\bin\Debug\net6.0\AngusHttpTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="AngusHttpTest.Tests.Features.SanityTest.VSContactlessHeartbeatFeature" name="TestsForHeartbeatVSContactless" />
+    </UnitTest>
+    <UnitTest name="Test05_TenantResponsiveRedirect" storage="c:\github\qagen5\angushttptest\bin\debug\net6.0\angushttptest.dll" id="9bb8b6af-6990-cd8f-a704-ce473d9650ff">
+      <Execution id="402a718f-10e1-42ef-9b5b-7cf5857183f3" />
+      <TestMethod codeBase="C:\GitHub\QAGen5\AngusHttpTest\bin\Debug\net6.0\AngusHttpTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="AngusHttpTest.Tests.Features.SanityTest.WebURLRedirectionFeature" name="Test05_TenantResponsiveRedirect" />
+    </UnitTest>
+    <UnitTest name="Test04_RRPanelRedirect" storage="c:\github\qagen5\angushttptest\bin\debug\net6.0\angushttptest.dll" id="ce23a38d-9f1b-a1e7-b218-3dee1bed48fd">
+      <Execution id="af353320-d556-49f9-8b0e-de446cc5fcdf" />
+      <TestMethod codeBase="C:\GitHub\QAGen5\AngusHttpTest\bin\Debug\net6.0\AngusHttpTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="AngusHttpTest.Tests.Features.SanityTest.WebURLRedirectionFeature" name="Test04_RRPanelRedirect" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="c81d2215-e150-5d52-2f80-1cc8c69928fc" executionId="7a96ce98-ca33-435d-9c15-dfbd051adda4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="82cc943b-efa4-c7ee-75c3-9e5fbbd5eaee" executionId="ee24d53b-81e1-4e5f-810c-8221c57ba804" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9bb8b6af-6990-cd8f-a704-ce473d9650ff" executionId="402a718f-10e1-42ef-9b5b-7cf5857183f3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="62f4a0b9-5de4-64a3-1997-c505294583d7" executionId="3ad17dcd-7c7a-4399-8f7c-4d556c0e3321" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fba6f587-8b43-afc2-c4f0-21dcd9844df4" executionId="7e3a7124-5ca2-4085-9ff1-18e18b088726" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ce23a38d-9f1b-a1e7-b218-3dee1bed48fd" executionId="af353320-d556-49f9-8b0e-de446cc5fcdf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="6" executed="6" passed="6" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>NUnit Adapter 4.5.0.0: Test execution started&#xD;
+Running selected tests in C:\GitHub\QAGen5\AngusHttpTest\bin\Debug\net6.0\AngusHttpTest.dll&#xD;
+   NUnit3TestExecutor discovered 6 of 6 NUnit test cases using Current Discovery mode, Non-Explicit run&#xD;
+NUnit Adapter 4.5.0.0: Test execution complete&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="MRIPF3GRQ4B" outcome="Warning" timestamp="2024-09-20T13:28:42.3859692-04:00">
+        <Text>Given Run Test Scenarios individually&#xD;
+-&gt; done: GlobalSteps.GivenRunTestScenariosIndividually() (0.0s)&#xD;
+When Navigate to Web URL AA ESI legacy, path: "/aa"&#xD;
+Url is https://ng5.angusanywhere.com/aa&#xD;
+-&gt; done: WebURLRedirectionStep.WhenNavigateToWebURLAAESILegacyPath("/aa") (0.1s)&#xD;
+Then Web URL should redirect to new Domain, statusCode: 302&#xD;
+-&gt; done: WebURLRedirectionStep.ThenWebURLShouldRedirectToNewDomainPathAndStatusCode(302) (0.0s)&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="MRIPF3GRQ4B" outcome="Warning" timestamp="2024-09-20T13:28:42.5790152-04:00">
+        <Text>Given Run Test Scenarios individually&#xD;
+-&gt; done: GlobalSteps.GivenRunTestScenariosIndividually() (0.0s)&#xD;
+When Navigate to Web URL AA ESI legacy, path: "/adminweb"&#xD;
+Url is https://ng5.angusanywhere.com/adminweb&#xD;
+-&gt; done: WebURLRedirectionStep.WhenNavigateToWebURLAAESILegacyPath("/adminweb") (0.1s)&#xD;
+Then Web URL should redirect to new Domain, statusCode: 302&#xD;
+-&gt; done: WebURLRedirectionStep.ThenWebURLShouldRedirectToNewDomainPathAndStatusCode(302) (0.0s)&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="MRIPF3GRQ4B" outcome="Warning" timestamp="2024-09-20T13:28:42.5831050-04:00">
+        <Text>Given Run Test Scenarios individually&#xD;
+-&gt; done: GlobalSteps.GivenRunTestScenariosIndividually() (0.0s)&#xD;
+When Navigate to Web URL AA ESI legacy, path: "/vstouch"&#xD;
+Url is https://ng5.angusanywhere.com/vstouch&#xD;
+-&gt; done: WebURLRedirectionStep.WhenNavigateToWebURLAAESILegacyPath("/vstouch") (0.0s)&#xD;
+Then Web URL should redirect to new Domain, statusCode: 302&#xD;
+-&gt; done: WebURLRedirectionStep.ThenWebURLShouldRedirectToNewDomainPathAndStatusCode(302) (0.0s)&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="MRIPF3GRQ4B" outcome="Warning" timestamp="2024-09-20T13:28:42.5875890-04:00">
+        <Text>Given Run Test Scenarios individually&#xD;
+-&gt; done: GlobalSteps.GivenRunTestScenariosIndividually() (0.0s)&#xD;
+When Navigate to Web URL AA ESI legacy, path: "/rrp"&#xD;
+Url is https://ng5.angusanywhere.com/rrp&#xD;
+-&gt; done: WebURLRedirectionStep.WhenNavigateToWebURLAAESILegacyPath("/rrp") (0.0s)&#xD;
+Then Web URL should redirect to new Domain, statusCode: 302&#xD;
+-&gt; done: WebURLRedirectionStep.ThenWebURLShouldRedirectToNewDomainPathAndStatusCode(302) (0.0s)&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="MRIPF3GRQ4B" outcome="Warning" timestamp="2024-09-20T13:28:42.7413367-04:00">
+        <Text>Given Run Test Scenarios individually&#xD;
+-&gt; done: GlobalSteps.GivenRunTestScenariosIndividually() (0.0s)&#xD;
+When Navigate to Web URL AA ESI legacy, path: "/Tenant/qacompany/responsive/default.aspx"&#xD;
+Url is https://ng5.angusanywhere.com/Tenant/qacompany/responsive/default.aspx&#xD;
+-&gt; done: WebURLRedirectionStep.WhenNavigateToWebURLAAESILegacyPath("/Tenant/qacompany...") (0.1s)&#xD;
+Then Web URL should redirect to new Domain, statusCode: 302&#xD;
+-&gt; done: WebURLRedirectionStep.ThenWebURLShouldRedirectToNewDomainPathAndStatusCode(302) (0.0s)&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="MRIPF3GRQ4B" outcome="Warning" timestamp="2024-09-20T13:28:44.1528482-04:00">
+        <Text>Given Authenticate to Visitor Contactless App&#xD;
+  --- table step argument ---&#xD;
+  | Username        | Password  |&#xD;
+  | contactlessuser | Angus1125 |&#xD;
+Url is https://ng5.angus.mrisoftware.com/authenticationapi/connect/token&#xD;
+Authentication for ContactlessVisitor: Token is 85ce7552a26d080c4e1d1452976ad3e7&#xD;
+-&gt; done: AuthenticationSteps.GivenAuthenticateToVisitorContactlessApp(&lt;table&gt;) (0.7s)&#xD;
+When Send heartbeat: deviceId = "AutomationTest_Sanity2022"&#xD;
+API: EmployeeAPIv2 - API endpoint: Post_VScontactless_Heartbeat_Send&#xD;
+Url is https://ng5.angus.mrisoftware.com/employeeapi/v2/visitor/set/heartbeat&#xD;
+-&gt; done: VSContactlessHeartbeatStep.WhenSendHeartbeatDeviceId("AutomationTest_Sa...") (0.7s)&#xD;
+Then Verify on DB: Heartbeat sent new ping&#xD;
+-&gt; done: VSContactlessHeartbeatStep.ThenVerifyOnDBHeartbeatSentNewPing() (0.5s)&#xD;
+</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>
